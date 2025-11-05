@@ -4,6 +4,10 @@
 
 Batch pipeline for converting images to full-color block-style ASCII (ANSI truecolor) that renders directly in a Linux console via generated Bash scripts.
 
+<img width="909" height="908" alt="image" src="https://github.com/user-attachments/assets/bda02d2a-2b1f-465d-ba9f-aba324837431" />
+
+
+
 ## Quick Start
 
 ### Step 1 — Convert Images to HTML
@@ -11,6 +15,9 @@ Use: https://folge.me/tools/image-to-ascii
 - Mode: **Blocks**
 - Color: **Full Color (best)**
 - Save each result as an `.html` file in a folder.
+
+<img width="1311" height="928" alt="image" src="https://github.com/user-attachments/assets/30d0d574-e305-45dc-a9de-287c26cb4320" />
+
 
 ### Step 2 — Generate Bash Render Scripts
 Run the provided Python script in the same folder as your `.html` files.  
