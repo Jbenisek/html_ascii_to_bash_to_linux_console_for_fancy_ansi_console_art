@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+# Console Full-Color ASCII Art (HTML → Bash)
+# By CyberAxe — www.OutLandishlyCrafted.ocm
+#
+# Purpose:
+#   Scan a directory for *.html exported from folge.me “Image to ASCII” (Blocks, Full Color),
+#   extract the ANSI payload, and emit a runnable Bash script per HTML that prints the art.
+#
+# Usage:
+#   python3 html_ascii_to_bash.py [--in DIR] [--out DIR]
+#
+# License:
+#   Code: MIT (see LICENSE-MIT)
+#   Art Outputs: CC BY 4.0 (credit required)
+#
+# Notes:
+#   - Ensure your terminal supports ANSI truecolor (24-bit).
+#   - The generated scripts disable line wrap for clean rendering, then restore it.
